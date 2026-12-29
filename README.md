@@ -1,55 +1,26 @@
-<div align="center">
-  <img src="./assets/header.svg" alt="Gerardo Gallardo — Full Stack Web Developer" width="100%" />
-</div>
-
-<br />
-
-<div align="center">
-  <a href="https://www.linkedin.com/in/gerardo-gallardo-dev/">
-    <img src="https://img.shields.io/badge/LinkedIn-gerardo--gallardo--dev-111322?style=for-the-badge&logo=linkedin&logoColor=A78BFA&labelColor=0B0D14" alt="LinkedIn" />
-  </a>
-  <a href="mailto:gg.gallardo21@proton.me">
-    <img src="https://img.shields.io/badge/Email-gg.gallardo21%40proton.me-111322?style=for-the-badge&logo=protonmail&logoColor=F472B6&labelColor=0B0D14" alt="Email" />
-  </a>
-</div>
+<img src="./assets/header.svg" alt="Gerardo Gallardo — Full Stack Web Developer" width="100%" />
 
 <br />
 
 ### Selected Work
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <strong>CRM CBrand</strong> <code>Production</code><br />
-      Custom CRM platform with user authentication, deployed on Linux VPS with <strong>Docker</strong>, <strong>Node.js</strong>, <strong>Caddy (HTTP/3)</strong>, and <strong>Cloudflare</strong>.
-    </td>
-    <td width="50%" valign="top">
-      <strong>Lead Control Dashboard — Alicom</strong> <code>In Progress</code><br />
-      Multi-tenant operational dashboard in <strong>Next.js</strong> &amp; <strong>TypeScript</strong> for monthly closings, control-desk approvals, renewals, and conversion metrics.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <strong>Cancelo Mi Deuda — Contacto Garantido</strong> <code>Live</code><br />
-      High-speed static site built with <strong>Astro</strong>, <strong>Tailwind CSS</strong> &amp; <strong>Cloudflare Pages (HTTP/3)</strong>, plus a companion <strong>WordPress</strong> platform for lead capture.
-    </td>
-    <td width="50%" valign="top">
-      <strong><a href="https://github.com/KuatroGz/Upgradable-Chests">Upgradable-Chests</a></strong> <code>Java · Modding</code><br />
-      Hytale game mod implementing a chest progression system. Built for fun outside web engineering.
-    </td>
-  </tr>
-</table>
+| Project | Stack | Scope |
+| :--- | :--- | :--- |
+| **CRM CBrand** `Production` | Node.js, Docker, Caddy, Cloudflare | Custom CRM with user authentication deployed on Linux VPS with HTTP/3. |
+| **Lead Control — Alicom** `In Progress` | Next.js, TypeScript, PostgreSQL | Multi-tenant operational dashboard for monthly closings, approvals, renewals, and channel conversion. |
+| **Cancelo Mi Deuda — Contacto Garantido** `Live` | Astro, Tailwind CSS, WordPress | High-speed static site on Cloudflare Pages (HTTP/3) + WordPress platform for lead capture. |
+| **[Upgradable-Chests](https://github.com/KuatroGz/Upgradable-Chests)** `Modding` | Java | Hytale game mod implementing a tiered chest progression system. |
 
 <br />
 
-### Tech Stack
+### Stack
 
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,nextjs,react,angular,astro,tailwind,nodejs,postgres,mysql,mongodb,docker,linux,cloudflare,wordpress,java&perline=8&theme=dark" alt="Tech Stack" />
-</div>
+- **Frontend:** TypeScript, JavaScript, Next.js, React, Angular, Astro, Tailwind CSS, Radix UI
+- **Backend & Data:** Node.js, PostgreSQL, MySQL, MariaDB, MongoDB
+- **Infrastructure:** Docker, Linux VPS, Caddy (HTTP/3), Cloudflare / Cloudflare Pages, WordPress
 
 <br />
 
-<div align="center">
-  <sub>Focused on clean architecture, fast interfaces, and reliable production deployments.</sub>
-</div>
+### Contact
+
+[LinkedIn](https://www.linkedin.com/in/gerardo-gallardo-dev/) · [gg.gallardo21@proton.me](mailto:gg.gallardo21@proton.me)
