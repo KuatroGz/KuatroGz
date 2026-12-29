@@ -45,18 +45,26 @@ Full Stack Web Developer from Culiacán, Mexico. I design, build, and deploy pro
 <table width="100%">
   <tr>
     <td width="50%" valign="top">
-      <img alt="CRM CBrand" src="./projects/crm-cbrand.svg" width="100%" />
+      <img src="./assets/bar-blue.svg" width="100%" height="3" alt="" /><br /><br />
+      <strong>CRM CBrand</strong> · <code>Production</code><br />
+      Custom CRM platform with user authentication, deployed on Linux VPS with <strong>Docker</strong>, <strong>Node.js</strong>, <strong>Caddy (HTTP/3)</strong> &amp; <strong>Cloudflare</strong>.
     </td>
     <td width="50%" valign="top">
-      <img alt="Lead Control — Alicom" src="./projects/lead-control.svg" width="100%" />
+      <img src="./assets/bar-green.svg" width="100%" height="3" alt="" /><br /><br />
+      <strong>Lead Control — Alicom</strong> · <code>In Progress</code><br />
+      Multi-tenant operational dashboard in <strong>Next.js</strong>, <strong>TypeScript</strong> &amp; <strong>PostgreSQL</strong> for monthly closings, approvals, renewals &amp; conversion metrics.
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://cancelomd.pages.dev" target="_blank"><img alt="Cancelo Mi Deuda" src="./projects/cancelo-mi-deuda.svg" width="100%" /></a>
+      <img src="./assets/bar-orange.svg" width="100%" height="3" alt="" /><br /><br />
+      <a href="https://cancelomd.pages.dev" target="_blank"><strong>Cancelo Mi Deuda — Contacto Garantido</strong></a> · <code>Live</code><br />
+      High-speed static site built with <strong>Astro</strong> &amp; <strong>Tailwind CSS</strong> on <strong>Cloudflare Pages (HTTP/3)</strong>, plus a companion <strong>WordPress</strong> platform for lead capture.
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/KuatroGz/Upgradable-Chests" target="_blank"><img alt="Upgradable-Chests" src="./projects/upgradable-chests.svg" width="100%" /></a>
+      <img src="./assets/bar-red.svg" width="100%" height="3" alt="" /><br /><br />
+      <a href="https://github.com/KuatroGz/Upgradable-Chests" target="_blank"><strong>Upgradable-Chests</strong></a> · <code>Open Source</code><br />
+      Hytale game mod in <strong>Java</strong> implementing a tiered chest progression system.
     </td>
   </tr>
 </table>
