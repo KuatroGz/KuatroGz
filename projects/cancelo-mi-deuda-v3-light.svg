@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 496 144" width="496" height="144" role="img" aria-label="Cancelo Mi Deuda">
   <rect x="0.5" y="0.5" width="495" height="143" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="1" />
   <rect x="0" y="0" width="496" height="3" fill="#EA580C" />
-  <text x="22" y="34" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="1.6" fill="#EA580C">LIVE · ASTRO + WORDPRESS</text>
-  <text x="474" y="34" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="1.2" fill="#EA580C">LINK ↗</text>
+  <text x="22" y="34" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="1.4" fill="#EA580C">LIVE · ASTRO + WORDPRESS</text>
+  <text x="474" y="34" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600" fill="#EA580C">cancelomd.pages.dev ↗</text>
   <text x="22" y="68" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, sans-serif" font-size="22" font-weight="700" fill="#1F2328">Cancelo Mi Deuda</text>
   <text x="22" y="96" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, sans-serif" font-size="13.5" fill="#57606A">Contacto Garantido · High-speed static site on Cloudflare Pages</text>
   <text x="22" y="116" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, sans-serif" font-size="13.5" fill="#57606A">(HTTP/3) plus companion WordPress platform for lead capture.</text>
