@@ -42,6 +42,10 @@ Full Stack Web Developer from Culiacán, Mexico. I design, build, and deploy pro
 
 ### My Projects
 
-<img src="./assets/projects-grid.svg" alt="My Projects — CRM CBrand, Lead Control Alicom, Cancelo Mi Deuda, Upgradable-Chests" width="100%" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/projects-grid.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/projects-grid-light.svg" />
+  <img src="./assets/projects-grid.svg" alt="My Projects — CRM CBrand, Lead Control Alicom, Cancelo Mi Deuda, Upgradable-Chests" width="100%" />
+</picture>
 
 <sub>Links: <a href="https://cancelomd.pages.dev">cancelomd.pages.dev</a> · <a href="https://github.com/KuatroGz/Upgradable-Chests">KuatroGz/Upgradable-Chests</a></sub>
