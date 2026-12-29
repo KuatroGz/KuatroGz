@@ -1,6 +1,17 @@
-<p align="right">
-  <strong>English</strong> · <a href="./README.es.md">Español</a>
-</p>
+<details>
+  <summary><strong>Ver en Español</strong></summary>
+
+  <br />
+
+  Desarrollador Web Full Stack de Culiacán, México. Diseño, desarrollo y despliego aplicaciones web en producción: desde sistemas CRM a la medida y dashboards operativos multitenant hasta infraestructura propia en VPS con Docker, Caddy y Cloudflare.
+
+  - 🔭 &nbsp; Actualmente desarrollando un **dashboard multitenant de Control de Leads** en Next.js y PostgreSQL
+  - 🚀 &nbsp; Despliegue de CRMs y sistemas web en producción sobre Linux VPS con **Docker + Caddy (HTTP/3)**
+  - 🗄️ &nbsp; Experiencia en bases de datos **SQL y NoSQL** (PostgreSQL, MySQL, MariaDB, MongoDB)
+  - 🎮 &nbsp; Fuera del desarrollo web, hago **mods de videojuegos en Java** (ej. [Upgradable-Chests](https://github.com/KuatroGz/Upgradable-Chests) para Hytale)
+  - 📫 &nbsp; Contáctame en [LinkedIn](https://www.linkedin.com/in/gerardo-gallardo-dev/) o en `gg.gallardo21@proton.me`
+
+</details>
 
 ## Hey 👋, I'm Gerardo Gallardo!
 
