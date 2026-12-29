@@ -62,6 +62,8 @@ Desarrollador Web Full Stack de Culiacán, México. Diseño, desarrollo y despli
 
 ---
 
+<sub><strong>English Version ↓</strong></sub>
+
 </details>
 
 ## Hey 👋, I'm Gerardo Gallardo!
