@@ -2,25 +2,22 @@
 
 <br />
 
-### Selected Work
-
-| Project | Stack | Scope |
-| :--- | :--- | :--- |
-| **CRM CBrand** `Production` | Node.js, Docker, Caddy, Cloudflare | Custom CRM with user authentication deployed on Linux VPS with HTTP/3. |
-| **Lead Control — Alicom** `In Progress` | Next.js, TypeScript, PostgreSQL | Multi-tenant operational dashboard for monthly closings, approvals, renewals, and channel conversion. |
-| **Cancelo Mi Deuda — Contacto Garantido** `Live` | Astro, Tailwind CSS, WordPress | High-speed static site on Cloudflare Pages (HTTP/3) + WordPress platform for lead capture. |
-| **[Upgradable-Chests](https://github.com/KuatroGz/Upgradable-Chests)** `Modding` | Java | Hytale game mod implementing a tiered chest progression system. |
+<img src="./assets/work.svg" alt="Selected Work — CRM CBrand, Lead Control Alicom, Cancelo Mi Deuda, Upgradable-Chests" width="100%" />
 
 <br />
 
-### Stack
-
-- **Frontend:** TypeScript, JavaScript, Next.js, React, Angular, Astro, Tailwind CSS, Radix UI
-- **Backend & Data:** Node.js, PostgreSQL, MySQL, MariaDB, MongoDB
-- **Infrastructure:** Docker, Linux VPS, Caddy (HTTP/3), Cloudflare / Cloudflare Pages, WordPress
+<img src="./assets/stack.svg" alt="Technical Stack — Frontend, Backend & Data, Infrastructure" width="100%" />
 
 <br />
 
-### Contact
-
-[LinkedIn](https://www.linkedin.com/in/gerardo-gallardo-dev/) · [gg.gallardo21@proton.me](mailto:gg.gallardo21@proton.me)
+<div align="center">
+  <a href="https://www.linkedin.com/in/gerardo-gallardo-dev/">
+    <img src="https://img.shields.io/badge/LINKEDIN-gerardo--gallardo--dev-09090B?style=for-the-badge&logo=linkedin&logoColor=2563EB&labelColor=18181B" alt="LinkedIn" />
+  </a>
+  <a href="mailto:gg.gallardo21@proton.me">
+    <img src="https://img.shields.io/badge/EMAIL-gg.gallardo21%40proton.me-09090B?style=for-the-badge&logo=protonmail&logoColor=2563EB&labelColor=18181B" alt="Email" />
+  </a>
+  <a href="https://github.com/KuatroGz/Upgradable-Chests">
+    <img src="https://img.shields.io/badge/REPO-Upgradable--Chests-09090B?style=for-the-badge&logo=github&logoColor=FAFAFA&labelColor=18181B" alt="Upgradable-Chests" />
+  </a>
+</div>

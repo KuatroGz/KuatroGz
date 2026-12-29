@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 220" width="1200" height="220" role="img" aria-label="Technical Stack — Gerardo Gallardo">
+  <defs>
+    <clipPath id="stackFrame">
+      <rect x="0" y="0" width="1200" height="220" rx="12" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#stackFrame)">
+    <rect width="1200" height="220" fill="#09090B" />
+
+    <!-- Header bar -->
+    <line x1="0" y1="54" x2="1200" y2="54" stroke="#18181B" stroke-width="1" />
+    <rect x="28" y="21" width="4" height="12" fill="#2563EB" />
+    <text x="42" y="31" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" letter-spacing="2" fill="#FAFAFA">
+      TECHNICAL STACK
+    </text>
+    <text x="1172" y="31" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" letter-spacing="1.4" fill="#71717A">
+      END-TO-END DELIVERY
+    </text>
+
+    <!-- 3-column dividers -->
+    <line x1="400" y1="54" x2="400" y2="220" stroke="#18181B" stroke-width="1" />
+    <line x1="800" y1="54" x2="800" y2="220" stroke="#18181B" stroke-width="1" />
+
+    <!-- Col 1: Frontend -->
+    <text x="36" y="88" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" letter-spacing="1.6" fill="#2563EB">
+      01 // FRONTEND &amp; UI
+    </text>
+    <text x="36" y="122" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, sans-serif" font-size="15" font-weight="600" fill="#FAFAFA">
+      TypeScript · JavaScript
+    </text>
+    <text x="36" y="148" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, sans-serif" font-size="14.5" fill="#A1A1AA">
+      Next.js · React · Angular · Astro
+    </text>
+    <text x="36" y="174" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, sans-serif" font-size="14.5" fill="#A1A1AA">
+      Tailwind CSS · Radix UI · HTML5 · CSS3
+    </text>
+
+    <!-- Col 2: Backend & Data -->
+    <text x="436" y="88" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" letter-spacing="1.6" fill="#2563EB">
+      02 // BACKEND &amp; DATA
+    </text>
+    <text x="436" y="122" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, sans-serif" font-size="15" font-weight="600" fill="#FAFAFA">
+      Node.js · SQL &amp; NoSQL
+    </text>
+    <text x="436" y="148" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, sans-serif" font-size="14.5" fill="#A1A1AA">
+      PostgreSQL · MySQL · MariaDB
+    </text>
+    <text x="436" y="174" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, sans-serif" font-size="14.5" fill="#A1A1AA">
+      MongoDB · REST APIs · Auth · Java
+    </text>
+
+    <!-- Col 3: Infrastructure -->
+    <text x="836" y="88" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" letter-spacing="1.6" fill="#2563EB">
+      03 // INFRASTRUCTURE
+    </text>
+    <text x="836" y="122" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, sans-serif" font-size="15" font-weight="600" fill="#FAFAFA">
+      Docker · Linux VPS
+    </text>
+    <text x="836" y="148" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, sans-serif" font-size="14.5" fill="#A1A1AA">
+      Caddy (HTTP/3) · Cloudflare
+    </text>
+    <text x="836" y="174" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, sans-serif" font-size="14.5" fill="#A1A1AA">
+      Cloudflare Pages · WordPress · Git
+    </text>
+  </g>
+
+  <rect x="0.5" y="0.5" width="1199" height="219" rx="12" fill="none" stroke="#27272A" stroke-width="1" />
+</svg>

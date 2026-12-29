@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 370" width="1200" height="370" role="img" aria-label="Selected Work — Gerardo Gallardo">
+  <defs>
+    <clipPath id="workFrame">
+      <rect x="0" y="0" width="1200" height="370" rx="12" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#workFrame)">
+    <rect width="1200" height="370" fill="#09090B" />
+
+    <!-- Section header bar -->
+    <line x1="0" y1="54" x2="1200" y2="54" stroke="#18181B" stroke-width="1" />
+    <rect x="28" y="21" width="4" height="12" fill="#2563EB" />
+    <text x="42" y="31" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" letter-spacing="2" fill="#FAFAFA">
+      SELECTED WORK
+    </text>
+    <text x="1172" y="31" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" letter-spacing="1.4" fill="#71717A">
+      04 SYSTEMS // 2025–PRESENT
+    </text>
+
+    <!-- 2x2 Bento Grid dividers -->
+    <line x1="600" y1="54" x2="600" y2="370" stroke="#18181B" stroke-width="1" />
+    <line x1="0" y1="212" x2="1200" y2="212" stroke="#18181B" stroke-width="1" />
+
+    <!-- Card 01: CRM CBrand -->
+    <text x="36" y="88" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" letter-spacing="1.4" fill="#71717A">
+      01 // PRODUCTION
+    </text>
+    <circle cx="554" cy="84" r="4" fill="#2563EB" />
+    <text x="36" y="118" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, sans-serif" font-size="21" font-weight="700" fill="#FAFAFA">
+      CRM CBrand
+    </text>
+    <text x="36" y="144" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, sans-serif" font-size="14" fill="#A1A1AA">
+      Custom CRM platform with user authentication, deployed on
+    </text>
+    <text x="36" y="164" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, sans-serif" font-size="14" fill="#A1A1AA">
+      Linux VPS using Docker, Node.js, Caddy (HTTP/3) &amp; Cloudflare.
+    </text>
+    <text x="36" y="194" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#60A5FA">
+      Node.js · Docker · Caddy · HTTP/3 · Cloudflare
+    </text>
+
+    <!-- Card 02: Lead Control — Alicom -->
+    <text x="636" y="88" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" letter-spacing="1.4" fill="#71717A">
+      02 // IN PROGRESS
+    </text>
+    <circle cx="1154" cy="84" r="4" fill="#3B82F6" />
+    <text x="636" y="118" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, sans-serif" font-size="21" font-weight="700" fill="#FAFAFA">
+      Lead Control — Alicom
+    </text>
+    <text x="636" y="144" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, sans-serif" font-size="14" fill="#A1A1AA">
+      Multi-tenant operational dashboard for monthly closings,
+    </text>
+    <text x="636" y="164" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, sans-serif" font-size="14" fill="#A1A1AA">
+      control-desk approvals, renewals &amp; channel conversion.
+    </text>
+    <text x="636" y="194" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#60A5FA">
+      Next.js · TypeScript · Multi-Tenant · PostgreSQL
+    </text>
+
+    <!-- Card 03: Cancelo Mi Deuda -->
+    <text x="36" y="246" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" letter-spacing="1.4" fill="#71717A">
+      03 // LIVE
+    </text>
+    <circle cx="554" cy="242" r="4" fill="#2563EB" />
+    <text x="36" y="276" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, sans-serif" font-size="21" font-weight="700" fill="#FAFAFA">
+      Cancelo Mi Deuda — Contacto Garantido
+    </text>
+    <text x="36" y="302" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, sans-serif" font-size="14" fill="#A1A1AA">
+      High-speed static platform on Cloudflare Pages (HTTP/3) +
+    </text>
+    <text x="36" y="322" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, sans-serif" font-size="14" fill="#A1A1AA">
+      WordPress site with WhatsApp Business Chat integration.
+    </text>
+    <text x="36" y="352" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#60A5FA">
+      Astro · Tailwind CSS · WordPress · Cloudflare Pages
+    </text>
+
+    <!-- Card 04: Upgradable-Chests -->
+    <text x="636" y="246" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" letter-spacing="1.4" fill="#71717A">
+      04 // OPEN SOURCE · MODDING
+    </text>
+    <circle cx="1154" cy="242" r="4" fill="#71717A" />
+    <text x="636" y="276" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, sans-serif" font-size="21" font-weight="700" fill="#FAFAFA">
+      Upgradable-Chests
+    </text>
+    <text x="636" y="302" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, sans-serif" font-size="14" fill="#A1A1AA">
+      Hytale game mod implementing a tiered chest progression
+    </text>
+    <text x="636" y="322" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, sans-serif" font-size="14" fill="#A1A1AA">
+      system. Side project exploring gameplay systems in Java.
+    </text>
+    <text x="636" y="352" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#60A5FA">
+      Java · Game Systems · github.com/KuatroGz/Upgradable-Chests
+    </text>
+  </g>
+
+  <rect x="0.5" y="0.5" width="1199" height="369" rx="12" fill="none" stroke="#27272A" stroke-width="1" />
+</svg>
