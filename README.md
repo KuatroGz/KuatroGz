@@ -42,10 +42,30 @@ Full Stack Web Developer from Culiacán, Mexico. I design, build, and deploy pro
 
 ### My Projects
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/projects-grid.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/projects-grid-light.svg" />
-  <img src="./assets/projects-grid.svg" alt="My Projects — CRM CBrand, Lead Control Alicom, Cancelo Mi Deuda, Upgradable-Chests" width="100%" />
-</picture>
-
-<sub>Links: <a href="https://cancelomd.pages.dev">cancelomd.pages.dev</a> · <a href="https://github.com/KuatroGz/Upgradable-Chests">KuatroGz/Upgradable-Chests</a></sub>
+<p align="left">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./projects/crm-cbrand-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./projects/crm-cbrand-light.svg" />
+    <img alt="CRM CBrand" src="./projects/crm-cbrand-dark.svg" width="49%" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./projects/lead-control-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./projects/lead-control-light.svg" />
+    <img alt="Lead Control — Alicom" src="./projects/lead-control-dark.svg" width="49%" />
+  </picture>
+  <br />
+  <a href="https://cancelomd.pages.dev" target="_blank">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./projects/cancelo-mi-deuda-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./projects/cancelo-mi-deuda-light.svg" />
+      <img alt="Cancelo Mi Deuda" src="./projects/cancelo-mi-deuda-dark.svg" width="49%" />
+    </picture>
+  </a>
+  <a href="https://github.com/KuatroGz/Upgradable-Chests" target="_blank">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./projects/upgradable-chests-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./projects/upgradable-chests-light.svg" />
+      <img alt="Upgradable-Chests" src="./projects/upgradable-chests-dark.svg" width="49%" />
+    </picture>
+  </a>
+</p>
