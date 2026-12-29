@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 84" width="380" height="84" role="img" aria-label="Lead Control — Alicom">
+  <rect x="0.5" y="0.5" width="379" height="83" rx="10" fill="#09090B" stroke="#27272A" />
+  <rect x="14" y="18" width="4" height="48" rx="2" fill="#3B82F6" />
+  <text x="30" y="34" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="16" font-weight="700" fill="#FAFAFA">Lead Control — Alicom</text>
+  <text x="364" y="32" text-anchor="end" font-family="ui-monospace, Menlo, monospace" font-size="10.5" fill="#60A5FA">IN PROGRESS</text>
+  <text x="30" y="54" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="12" fill="#A1A1AA">Multi-tenant operational leads dashboard</text>
+  <text x="30" y="70" font-family="ui-monospace, Menlo, monospace" font-size="10.5" fill="#71717A">Next.js · TypeScript · PostgreSQL</text>
+</svg>

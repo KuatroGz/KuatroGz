@@ -1,23 +1,35 @@
-<img src="./assets/header.svg" alt="Gerardo Gallardo — Full Stack Web Developer" width="100%" />
+## Hey, I'm Gerardo Gallardo!
+
+<a href="https://www.linkedin.com/in/gerardo-gallardo-dev/"><img src="https://img.shields.io/badge/LinkedIn-09090B?style=flat-square&logo=linkedin&logoColor=2563EB" alt="LinkedIn" /></a>
+<a href="mailto:gg.gallardo21@proton.me"><img src="https://img.shields.io/badge/Email-09090B?style=flat-square&logo=protonmail&logoColor=2563EB" alt="Email" /></a>
+
+Full Stack Web Developer from Culiacán, Mexico. I design, build, and deploy production web applications—from custom CRMs and multi-tenant operational dashboards to self-hosted VPS infrastructure with Docker, Caddy, and Cloudflare.
 
 <br />
 
-<img src="./assets/work.svg" alt="Selected Work — CRM CBrand, Lead Control Alicom, Cancelo Mi Deuda, Upgradable-Chests" width="100%" />
+### More About Me
+
+- Currently building a **multi-tenant Lead Control Dashboard** in Next.js & PostgreSQL
+- Working on **freelance & retainer** web systems deployed on Linux VPS with **Docker + Caddy (HTTP/3)**
+- Comfortable across **SQL & NoSQL** databases (PostgreSQL, MySQL, MariaDB, MongoDB)
+- Outside of web engineering, I enjoy **game modding in Java** (e.g., [Upgradable-Chests](https://github.com/KuatroGz/Upgradable-Chests) for Hytale)
+- Reach me on [LinkedIn](https://www.linkedin.com/in/gerardo-gallardo-dev/) or at `gg.gallardo21@proton.me`
 
 <br />
 
-<img src="./assets/stack.svg" alt="Technical Stack — Frontend, Backend & Data, Infrastructure" width="100%" />
+### Languages & Tools
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=ts,js,nextjs,react,angular,astro,tailwind,nodejs,postgres,mysql,mongodb,docker,linux,cloudflare,wordpress,java&perline=8&theme=dark" alt="Languages and Tools" />
+</p>
 
 <br />
 
-<div align="center">
-  <a href="https://www.linkedin.com/in/gerardo-gallardo-dev/">
-    <img src="https://img.shields.io/badge/LINKEDIN-gerardo--gallardo--dev-09090B?style=for-the-badge&logo=linkedin&logoColor=2563EB&labelColor=18181B" alt="LinkedIn" />
-  </a>
-  <a href="mailto:gg.gallardo21@proton.me">
-    <img src="https://img.shields.io/badge/EMAIL-gg.gallardo21%40proton.me-09090B?style=for-the-badge&logo=protonmail&logoColor=2563EB&labelColor=18181B" alt="Email" />
-  </a>
-  <a href="https://github.com/KuatroGz/Upgradable-Chests">
-    <img src="https://img.shields.io/badge/REPO-Upgradable--Chests-09090B?style=for-the-badge&logo=github&logoColor=FAFAFA&labelColor=18181B" alt="Upgradable-Chests" />
-  </a>
-</div>
+### My Projects
+
+<p align="left">
+  <img alt="CRM CBrand" src="./projects/crm-cbrand.svg" width="380" />
+  <img alt="Lead Control — Alicom" src="./projects/lead-control.svg" width="380" />
+  <a href="https://cancelomd.pages.dev" target="_blank"><img alt="Cancelo Mi Deuda" src="./projects/cancelo-mi-deuda.svg" width="380" /></a>
+  <a href="https://github.com/KuatroGz/Upgradable-Chests" target="_blank"><img alt="Upgradable-Chests" src="./projects/upgradable-chests.svg" width="380" /></a>
+</p>
