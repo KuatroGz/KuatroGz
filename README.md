@@ -45,22 +45,18 @@ Full Stack Web Developer from Culiacán, Mexico. I design, build, and deploy pro
 <table width="100%">
   <tr>
     <td width="50%" valign="top">
-      <img alt="CRM CBrand" src="./projects/crm-cbrand.svg" height="40" /><br />
-      Custom CRM with user authentication deployed on Linux VPS with <strong>Docker</strong>, <strong>Node.js</strong>, <strong>Caddy (HTTP/3)</strong> &amp; <strong>Cloudflare</strong>.
+      <img alt="CRM CBrand" src="./projects/crm-cbrand.svg" width="100%" />
     </td>
     <td width="50%" valign="top">
-      <img alt="Lead Control" src="./projects/lead-control.svg" height="40" /><br />
-      Multi-tenant operational dashboard in <strong>Next.js</strong>, <strong>TypeScript</strong> &amp; <strong>PostgreSQL</strong> for monthly closings, renewals &amp; conversion metrics.
+      <img alt="Lead Control — Alicom" src="./projects/lead-control.svg" width="100%" />
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://cancelomd.pages.dev" target="_blank"><img alt="Cancelo Mi Deuda" src="./projects/cancelo-mi-deuda.svg" height="40" /></a><br />
-      Static site for Contacto Garantido built with <strong>Astro</strong> &amp; <strong>Tailwind CSS</strong> on <strong>Cloudflare Pages (HTTP/3)</strong> + companion <strong>WordPress</strong> site.
+      <a href="https://cancelomd.pages.dev" target="_blank"><img alt="Cancelo Mi Deuda" src="./projects/cancelo-mi-deuda.svg" width="100%" /></a>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/KuatroGz/Upgradable-Chests" target="_blank"><img alt="Upgradable-Chests" src="./projects/upgradable-chests.svg" height="40" /></a><br />
-      Open-source Hytale game mod in <strong>Java</strong> implementing a tiered chest progression system.
+      <a href="https://github.com/KuatroGz/Upgradable-Chests" target="_blank"><img alt="Upgradable-Chests" src="./projects/upgradable-chests.svg" width="100%" /></a>
     </td>
   </tr>
 </table>
