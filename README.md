@@ -1,3 +1,7 @@
+<p align="right">
+  <strong>English</strong> · <a href="./README.es.md">Español</a>
+</p>
+
 ## Hey 👋, I'm Gerardo Gallardo!
 
 <a href="https://www.linkedin.com/in/gerardo-gallardo-dev/"><img align="left" alt="LinkedIn" src="./assets/linkedin.svg" height="20px" /></a>
